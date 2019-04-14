@@ -1,5 +1,7 @@
 # Welcome to the Rushhour wiki!
 
+[[images/census_graph.png|SF census region graph]]
+
 **Team members:**
 1. Koki Sasagawa, MSI 
 2. Alicia Ge, MSI 
