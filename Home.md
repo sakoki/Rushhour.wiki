@@ -14,9 +14,9 @@ This project is for the University of Michigan School of Information, Masters of
     <th>Technical Documentation</th>
   <tr>
   <tr>
-    <td>[[About Rushhour|Rushhour Overview]]</td>
+    <td>[[Introduction|Rushhour Overview]]</td>
     <td>[[Setup Guide]]</td>
-    <td>[[Technical Documentation]]</td>
+    <td>[[Documentation]]</td>
   </tr>
   <tr>
     <td>The motivation behind the project</td>
