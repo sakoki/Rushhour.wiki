@@ -1,6 +1,8 @@
 # Welcome to the Rushhour wiki!
 
-[[images/census_graph.png|SF census region graph]]
+<p align="center">
+  <img src="images/census_graph.png" width="300" height="300"/>
+</p>
 
 **Team members:**
 1. Koki Sasagawa, MSI 
