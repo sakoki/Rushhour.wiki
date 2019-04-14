@@ -21,7 +21,7 @@ This project is for the University of Michigan School of Information, Masters of
   <tr>
     <td>The motivation behind the project</td>
     <td>Step-by-step installation guide for setting up system dependencies to run the code</td>
-    <td>Detailed technical documentation of code</td>
+    <td>Detailed technical documentation of code and data</td>
   </tr>
 </table>
   
