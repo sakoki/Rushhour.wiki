@@ -19,7 +19,7 @@ This project is for the University of Michigan School of Information, Masters of
     <th>Technical Documentation</th>
   <tr>
   <tr>
-    <td>[[About Rushhour]]</td>
+    <td>[[About Rushhour|Rushhour Overview]]</td>
     <td>[[Setup Guide]]</td>
     <td>[[Technical Documentation]]</td>
   </tr>
