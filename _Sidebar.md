@@ -1,2 +1,2 @@
-[[Home|Home]]
-[[Introduction|Rushhour Overview]]
+1. [[Home|Home]]
+2. [[Introduction|Rushhour Overview]]
