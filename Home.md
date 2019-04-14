@@ -1,7 +1,5 @@
 # Welcome to the Rushhour wiki!
 
-
-
 **Team members:**
 1. Koki Sasagawa, MSI 
 2. Alicia Ge, MSI 
@@ -26,4 +24,7 @@ This project is for the University of Michigan School of Information, Masters of
     <td>Detailed technical documentation of code and data</td>
   </tr>
 </table>
-  
+
+<p align="center">
+  <img src="images/census_graph.png" width="500" height="500"/>
+</p>
