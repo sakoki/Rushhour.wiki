@@ -1,8 +1,6 @@
 # Welcome to the Rushhour wiki!
 
-<p align="center">
-  <img src="images/census_graph.png" width="500" height="500"/>
-</p>
+
 
 **Team members:**
 1. Koki Sasagawa, MSI 
