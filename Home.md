@@ -1,4 +1,4 @@
-# Welcome to the Rushhour wiki!
+# Welcome to the \#Rushhour wiki!
 
 **Team members:**
 1. Koki Sasagawa, MSI 
