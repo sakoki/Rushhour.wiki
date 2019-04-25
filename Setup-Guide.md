@@ -27,7 +27,7 @@ The Twitter data was provided by the University of Michigan. Any other source of
 
 A filtered and formatted version of the Census boundary file is available in the `temp_data` directory as `sf_GEOID_GIS_data.shp`. However, if you wish to download the raw copy, simply click on the link to be directed to the source website. 
 
-To download the SFMTA speed data, we must make an FTP request. Please run the following notebook: [[get_sfmta_data|].
+To download the SFMTA speed data, we must make an FTP request. Please run the following notebook: `get_sfmta_data`.
 
 After you have completed steps 2 and 3, you are now ready to run the code and train a neural network and make speed predictions. Please refer to the [[documentation|Technial Documentation]] to get an overview of different preparatory stages and relevant functions. 
 
