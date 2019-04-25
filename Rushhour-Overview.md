@@ -1,10 +1,8 @@
 ## Motivation
-Rushhour is a multi-time series prediction project aimed to predict the speed of vehicles using predictive features extracted from historical speed data and social media traffic. Vehicle speeds will be directly impacted by various factors such as the number of vehicles on the road, road conditions, number of pedestrians, major events (i.e., parades, concerts, traffic accidents), etc. Our hypothesis is that social media data may capture some of the dynamic activity in a region which impacts traffic conditions.
 
-For example, when a concert is scheduled to take place in a location, we expect there to be a large number of individuals moving to a certain destination. This can lead to increased traffic congestion which impacts vehicle speed. We expect social media users to mention this event in some form on social media (i.e, video, status update, photos). By following the activity trend on social media, it may help us have some predictable measure towards traffic conditions. 
+Vehicle speeds can be impacted by a variety of factors such as the number of vehicles on the road, the number of pedestrians, construction work among other road conditions. Certain events such as concerts may cause an influx of people to one location, leading to increased road congestion and impacted vehicle speeds. Historical speed data alone, however, may not be sufficient to forecast vehicle speeds affected by these events due to their random and infrequent nature. These events, however, may be detectable in other avenues of information such as social media.
 
-## Dataset
-For this project, the following datasets were used: 
-1. SFMTA operated vehicle speed data 
-2. Tweets 
+User’s often mention on social media real-world events that are significant to them. For example, if a famous artist comes to perform at a venue, we may see an increase in mention of this event on social media prior to or during the event. **Digital traffic over social media can be naturally structured as a time series, and trends in social media over time may have predictive value towards forecasting real-world phenomena such as vehicle speeds.**
+
+To explore this question, we began #Rushhour, a multi-time series forecasting project aimed at predicting the generalized speed of vehicles in a geographical region. Using historical vehicle speed data supplemented with predictive features extracted from social media data, we compared different predictive models and observed if social media data can improve performance. 
 
