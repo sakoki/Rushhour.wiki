@@ -29,7 +29,7 @@ A filtered and formatted version of the Census boundary file is available in the
 
 To download the SFMTA speed data, we must make an FTP request. Please run the following notebook: [[get_sfmta_data|].
 
-After you have completed steps 2 and 3, you are now ready to run the code and train a neural network and make speed predictions. Please refer to the [[Documentation|Technial Documentation]] to get an overview of different preparatory stages and relevant functions. 
+After you have completed steps 2 and 3, you are now ready to run the code and train a neural network and make speed predictions. Please refer to the [[documentation|Technial Documentation]] to get an overview of different preparatory stages and relevant functions. 
 
 ---
 1.  Rossiter, K. (2011). What are census blocks?. [online] The United States Census Bureau. Available at: <https://www.census.gov/newsroom/blogs/random-samplings/2011/07/what-are-census-blocks.html> [Accessed 25 Apr. 2019].
