@@ -1,6 +1,11 @@
-## Dataset 
+## Dataset
 
 For this project, the following datasets were used: 
-1. San Francisco Municipal Transportation Agency (SFMTA): HIstorical raw AVL/GPS data (Daily vehicle speeds for the entire year of 2016) 
-2. University of Michigan: Twitter Data (10% of all tweets - 500million estimated a day - 50,000,000 tweets a day. 
-3. Census Bureau: San Francisco Census Boundaries 
+
+| Files                                                                                                                              | Provider                                              | Description                                                                                                                                                                                                                                          | Structure |
+| :--------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------- |
+| Tweets                                                                                                                             | University of Michigan                                | UoM has access to 10% of all tweets daily (~500 million estimated daily --> 50,000,000).                                                                                                                                                             | json      |
+| [SFMTA Vehicle Speeds](https://data.sfgov.org/Transportation/Historical-raw-AVL-GPS-data/5fk7-ivit)                                | San Francisco Municipal Transportation Agency (SFMTA) | Historical raw AVL/GPS recordings of SFMTA operated vehicle speed and geolocation (lon, lat) over 24hrs from 2013 - 2016.                                                                                                                            | csv       |
+| [SF Census blocks 2010](https://data.sfgov.org/Geographic-Locations-and-Boundaries/Census-2010-Tracts-for-San-Francisco/rarb-5ahf) | Census Bureau                                         | Statistical areas bounded by visible features such as roads, streams, railroad tracks, and by non-visible boundaries such as property lines, city township, school district, county limits, and short line-of-sight extensions of roads.<sup>1</sup> | shp       |
+
+1.  Rossiter, K. (2011). What are census blocks?. [online] The United States Census Bureau. Available at: <https://www.census.gov/newsroom/blogs/random-samplings/2011/07/what-are-census-blocks.html> [Accessed 25 Apr. 2019].
